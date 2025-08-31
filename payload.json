@@ -1,0 +1,10 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": { "name": "img-anlz-uploads-923625121598-dev" },
+        "object": { "key": "uploads/test-fix-2.jpg" }
+      }
+    }
+  ]
+}
